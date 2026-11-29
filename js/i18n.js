@@ -1,0 +1,146 @@
+// All fixed page text in English and Hindi. Store-specific text lives in data/store.json.
+export const TEXT = {
+  en: {
+    switchTo: 'हिन्दी',
+    navMedicines: 'Medicines',
+    navAbout: 'About',
+    navVisit: 'Visit us',
+    licenceVerified: 'Licensed pharmacy',
+    hospital: 'Hospital store',
+    loading: 'Loading…',
+    call: 'Call now',
+    whatsapp: 'WhatsApp',
+    directions: 'Get directions',
+    openNow: 'Open now',
+    closedNow: 'Closed now',
+    closesAt: 'Open · closes {time}',
+    opensAt: 'Closed · opens {time}',
+    closedToday: 'Closed today',
+    today: 'Today',
+    stockStatus: 'Stock list',
+    pharmacistOnDuty: 'Pharmacist on duty',
+    licenceNo: 'Drug licence no.',
+    licenceHolder: 'Licence holder',
+    pharmacist: 'Registered pharmacist',
+    regNo: 'Reg. no.',
+    statTotal: 'Medicines listed',
+    statInStock: 'In stock',
+    statOut: 'Out of stock',
+    medicines: 'Medicines & prices',
+    medicinesSub: 'Check what is in stock before you visit.',
+    searchPlaceholder: 'Search medicine, salt or company',
+    count: 'Showing {n} of {total}',
+    noMatch: 'No medicine matches your search. Call us — we may be able to order it.',
+    noMedicines: 'No medicines listed yet.',
+    updatedToday: 'Updated today',
+    updatedOneDay: 'Updated 1 day ago',
+    updatedDaysAgo: 'Updated {n} days ago',
+    overdue: 'Update overdue · {n} days ago',
+    noUpdateDate: 'Update date not given',
+    loadFailed: 'Could not load',
+    loadFailedText: 'The stock list could not be loaded right now. Please call us or try again later.',
+    outOfStock: 'Out of stock',
+    colMedicine: 'Medicine',
+    colManufacturer: 'Company',
+    colStock: 'Stock',
+    colPtr: 'PTR',
+    colPtc: 'PTC',
+    colMarkup: 'Markup',
+    colMrp: 'MRP',
+    disclaimer: 'Prices are shown for transparency and are not a price cap; DPCO/NPPA rules apply. Stock changes during the day.',
+    aboutTitle: 'About us',
+    since: 'Serving since {year}',
+    servicesTitle: 'Our services',
+    trustTitle: 'Licence & pharmacist',
+    visitTitle: 'Visit us',
+    address: 'Address',
+    phone: 'Phone',
+    hoursTitle: 'Opening hours',
+    closed: 'Closed',
+    days: { mon: 'Monday', tue: 'Tuesday', wed: 'Wednesday', thu: 'Thursday', fri: 'Friday', sat: 'Saturday', sun: 'Sunday' },
+    copyright: '© {year} {name}. All rights reserved.',
+  },
+  hi: {
+    switchTo: 'English',
+    navMedicines: 'दवाइयाँ',
+    navAbout: 'हमारे बारे में',
+    navVisit: 'पता',
+    licenceVerified: 'लाइसेंस प्राप्त फार्मेसी',
+    hospital: 'अस्पताल स्टोर',
+    loading: 'लोड हो रहा है…',
+    call: 'कॉल करें',
+    whatsapp: 'WhatsApp',
+    directions: 'रास्ता देखें',
+    openNow: 'अभी खुला है',
+    closedNow: 'अभी बंद है',
+    closesAt: 'खुला · {time} पर बंद होगा',
+    opensAt: 'बंद · {time} पर खुलेगा',
+    closedToday: 'आज बंद',
+    today: 'आज',
+    stockStatus: 'स्टॉक सूची',
+    pharmacistOnDuty: 'ड्यूटी पर फार्मासिस्ट',
+    licenceNo: 'ड्रग लाइसेंस नं.',
+    licenceHolder: 'लाइसेंस धारक',
+    pharmacist: 'पंजीकृत फार्मासिस्ट',
+    regNo: 'पंजीकरण नं.',
+    statTotal: 'कुल दवाइयाँ',
+    statInStock: 'स्टॉक में',
+    statOut: 'स्टॉक में नहीं',
+    medicines: 'दवाइयाँ और कीमतें',
+    medicinesSub: 'आने से पहले देख लें कि क्या स्टॉक में है।',
+    searchPlaceholder: 'दवा, सॉल्ट या कंपनी खोजें',
+    count: '{total} में से {n}',
+    noMatch: 'आपकी खोज से कोई दवा नहीं मिली। हमें कॉल करें — हम मंगवा सकते हैं।',
+    noMedicines: 'अभी कोई दवा नहीं जोड़ी गई है।',
+    updatedToday: 'आज अपडेट हुआ',
+    updatedOneDay: '1 दिन पहले अपडेट',
+    updatedDaysAgo: '{n} दिन पहले अपडेट',
+    overdue: 'अपडेट बाकी · {n} दिन पहले',
+    noUpdateDate: 'अपडेट की तारीख नहीं दी गई',
+    loadFailed: 'लोड नहीं हुआ',
+    loadFailedText: 'अभी स्टॉक सूची लोड नहीं हो सकी। कृपया हमें कॉल करें या बाद में कोशिश करें।',
+    outOfStock: 'स्टॉक में नहीं',
+    colMedicine: 'दवा',
+    colManufacturer: 'कंपनी',
+    colStock: 'स्टॉक',
+    colPtr: 'PTR',
+    colPtc: 'PTC',
+    colMarkup: 'मार्कअप',
+    colMrp: 'MRP',
+    disclaimer: 'कीमतें पारदर्शिता के लिए दिखाई गई हैं, मूल्य सीमा नहीं; DPCO/NPPA नियम लागू हैं। स्टॉक दिन में बदलता रहता है।',
+    aboutTitle: 'हमारे बारे में',
+    since: '{year} से सेवा में',
+    servicesTitle: 'हमारी सेवाएँ',
+    trustTitle: 'लाइसेंस और फार्मासिस्ट',
+    visitTitle: 'हमसे मिलें',
+    address: 'पता',
+    phone: 'फोन',
+    hoursTitle: 'खुलने का समय',
+    closed: 'बंद',
+    days: { mon: 'सोमवार', tue: 'मंगलवार', wed: 'बुधवार', thu: 'गुरुवार', fri: 'शुक्रवार', sat: 'शनिवार', sun: 'रविवार' },
+    copyright: '© {year} {name}। सर्वाधिकार सुरक्षित।',
+  },
+};
+
+export const fmt = (str, vars) => str.replace(/\{(\w+)\}/g, (_, k) => vars[k] ?? '');
+
+// store.json text can be a plain string or { "en": "...", "hi": "..." }.
+export const pick = (value, lang) =>
+  value && typeof value === 'object' ? value[lang] || value.en || '' : String(value ?? '');
+
+// Remember the chosen language in this browser (works without storage too).
+export function savedLang() {
+  try { return localStorage.getItem('lang') === 'hi' ? 'hi' : 'en'; } catch { return 'en'; }
+}
+export function saveLang(lang) {
+  try { localStorage.setItem('lang', lang); } catch { /* ignore */ }
+}
+
+// Fill every element marked data-i18n / data-i18n-placeholder.
+export function applyText(t) {
+  document.querySelectorAll('[data-i18n]').forEach((node) => { node.textContent = t[node.dataset.i18n]; });
+  document.querySelectorAll('[data-i18n-placeholder]').forEach((node) => {
+    node.placeholder = t[node.dataset.i18nPlaceholder];
+    node.setAttribute('aria-label', node.placeholder);
+  });
+}
