@@ -54,7 +54,8 @@ export function renderStore(store) {
 
   for (const id of ['store-address', 'visit-address']) $(id).textContent = store.address;
   for (const id of ['licence-no', 'hero-licence', 'footer-licence']) $(id).textContent = store.drugLicenceNo;
-  $('licence-holder').textContent = store.licenceHolder;
+  for (const id of ['proprietor', 'hero-proprietor']) $(id).textContent = store.proprietorOrAuthorisedPerson;
+  $('gst-no').textContent = store.gstNo;
   for (const id of ['pharmacist-name', 'hero-pharmacist']) $(id).textContent = store.pharmacistName;
   $('pharmacist-reg').textContent = store.pharmacistRegNo;
   $('hospital-badge').hidden = !store.isHospitalStore;
