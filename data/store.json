@@ -48,6 +48,8 @@
     "sat": "08:00-22:00",
     "sun": "09:00-14:00"
   },
+  "gstNo": "AXTPP3152G1Z1",
+  "proprietorOrAuthorisedPerson": "Mr. K.N. Pant",
   "drugLicenceNo": "RLF21UP2025003933 and RLF21UP2025003959",
   "licenceHolder": "",
   "pharmacistName": "Mr. Deen Dayal",
@@ -59,7 +61,5 @@
     "overdueDays": 7,
     "markupLimit": 100,
     "lowStockBelow": 10
-  },
-  "gstNo": "AXTPP3152G1Z1",
-  "proprietorOrAuthorisedPerson": "Mr. K.N. Pant"
+  }
 }
