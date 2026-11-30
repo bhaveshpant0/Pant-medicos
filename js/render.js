@@ -53,7 +53,7 @@ export function renderStore(store) {
   $('footer-name').textContent = store.name;
 
   for (const id of ['store-address', 'visit-address']) $(id).textContent = store.address;
-  for (const id of ['licence-no', 'hero-licence', 'footer-licence']) $(id).textContent = store.drugLicenceNo;
+  for (const id of ['licence-no', 'footer-licence']) $(id).textContent = store.drugLicenceNo;
   for (const id of ['proprietor', 'hero-proprietor']) $(id).textContent = store.proprietorOrAuthorisedPerson;
   $('gst-no').textContent = store.gstNo;
   for (const id of ['pharmacist-name', 'hero-pharmacist']) $(id).textContent = store.pharmacistName;

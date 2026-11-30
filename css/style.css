@@ -243,3 +243,7 @@ p { margin: 0 0 8px; }
   h2 { font-size: 21px; }
   .section { padding-top: 32px; }
 }
+
+.licence-download { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; margin-top: 6px; }
+.licence-download a { display: inline-block; padding: 5px 10px; border-radius: 8px; background: #ccfbf1; color: #115e59; font-size: .85rem; text-decoration: none; }
+.licence-download a:hover, .licence-download a:focus-visible { text-decoration: underline; }
