@@ -2,12 +2,12 @@
   "name": "Pant Medicos",
   "since": 1998,
   "tagline": {
-    "en": "Your trusted neighbourhood chemist in Aminabad",
-    "hi": "अमीनाबाद में आपका भरोसेमंद मोहल्ले का केमिस्ट"
+    "en": "Your trusted neighbourhood chemist in Amaria, Pilibhit",
+    "hi": "अमरिया, पीलीभीत में आपका भरोसेमंद मोहल्ले का केमिस्ट"
   },
   "about": {
-    "en": "A family-run pharmacy serving Aminabad for over 25 years. Genuine medicines, honest prices and a registered pharmacist on duty during all opening hours.",
-    "hi": "25 से अधिक वर्षों से अमीनाबाद की सेवा कर रही एक पारिवारिक फार्मेसी। असली दवाइयाँ, ईमानदार कीमतें और खुलने के पूरे समय पंजीकृत फार्मासिस्ट मौजूद।"
+    "en": "A family-run pharmacy serving Amaria for over 25 years. Genuine medicines, honest prices and a registered pharmacist on duty during all opening hours.",
+    "hi": "25 से अधिक वर्षों से अमरिया की सेवा कर रही एक पारिवारिक फार्मेसी। असली दवाइयाँ, ईमानदार कीमतें और खुलने के पूरे समय पंजीकृत फार्मासिस्ट मौजूद।"
   },
   "services": [
     { "en": "Prescription medicines", "hi": "पर्चे वाली दवाइयाँ" },
@@ -17,11 +17,10 @@
     { "en": "Baby & mother care", "hi": "शिशु और माँ की देखभाल" },
     { "en": "Surgical & first aid", "hi": "सर्जिकल और प्राथमिक चिकित्सा" }
   ],
-
-  "address": "12, Aminabad Road, Lucknow, UP 226018",
+  "address": "Amaria, Pilibhit, Uttar Pradesh",
   "phone": "+91 98765 43210",
   "whatsapp": "919876543210",
-  "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Aminabad+Road+Lucknow",
+  "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pant+Medicos%2C+Amaria%2C+Pilibhit%2C+Uttar+Pradesh",
   "hours": {
     "mon": "08:00-22:00",
     "tue": "08:00-22:00",
@@ -31,14 +30,14 @@
     "sat": "08:00-22:00",
     "sun": "09:00-14:00"
   },
-
-  "drugLicenceNo": "UP-32-20B-114582",
-  "licenceHolder": "Rajesh Sharma",
-  "pharmacistName": "Anil Kumar Verma",
-  "pharmacistRegNo": "UPSPC-45821",
+  "gstNo": "AXTPP3152G1Z1",
+  "proprietorOrAuthorisedPerson": "Mr. K.N. Pant",
+  "drugLicenceNo": "RLF21UP2025003933 and RLF21UP2025003959",
+  "licenceHolder": "",
+  "pharmacistName": "Mr. Deen Dayal",
+  "pharmacistRegNo": "104251",
   "pharmacistPhoto": "",
   "isHospitalStore": false,
-
   "medicinesFile": "data/medicines.xlsx",
   "settings": {
     "overdueDays": 7,
