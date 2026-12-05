@@ -1,6 +1,6 @@
 // Entry point: load store.json + medicines.xlsx, then draw the page.
 import { TEXT, fmt, savedLang, saveLang, applyText } from './i18n.js';
-import { loadStore, loadMedicines, latestUpdate, daysSince } from './data.js';
+import { loadStore, loadMedicines } from './data.js';
 import { renderStore, renderStoreText, renderStats, renderMedicines, setBadge, el } from './render.js';
 
 const $ = (id) => document.getElementById(id);
@@ -17,13 +17,10 @@ const state = {
 const t = () => TEXT[state.lang];
 const settings = () => ({ overdueDays: 7, markupLimit: 100, lowStockBelow: 10, ...(state.store?.settings || {}) });
 
-function showFreshness() {
+function updateStatus() {
   if (state.failed) return setBadge('red', t().loadFailed);
   if (!state.loaded) return;
-  const days = daysSince(latestUpdate(state.records));
-  if (days === null) return setBadge('amber', t().noUpdateDate);
-  if (days > settings().overdueDays) return setBadge('amber', fmt(t().overdue, { n: days }));
-  setBadge('green', days === 0 ? t().updatedToday : days === 1 ? t().updatedOneDay : fmt(t().updatedDaysAgo, { n: days }));
+  $('status-badge').style.display = 'none';
 }
 
 function drawList() {
@@ -47,7 +44,7 @@ function applyLanguage() {
   applyText(t());
   $('lang-btn').textContent = t().switchTo;
   if (state.store) renderStoreText(state.store, state.lang, t());
-  showFreshness();
+  updateStatus();
   drawList();
 }
 
@@ -73,7 +70,7 @@ async function start() {
     console.error(err);
     state.failed = true;
   }
-  showFreshness();
+  updateStatus();
   drawList();
 }
 

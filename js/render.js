@@ -161,11 +161,9 @@ export function renderMedicines(container, records, fields, { t, settings, query
   const cols = [
     ['brand_name', t.colMedicine],
     ['manufacturer', t.colManufacturer],
-    ['stock_qty', t.colStock],
     ['ptr', t.colPtr],
     ['ptc', t.colPtc],
     ['markup', t.colMarkup],
-    ['mrp', t.colMrp],
   ].filter(([f]) => (f === 'markup' ? fields.includes('ptr') && fields.includes('ptc') : fields.includes(f)));
 
   const table = el('table', 'med-table');
